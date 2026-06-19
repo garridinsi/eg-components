@@ -36,8 +36,8 @@
     "@stencil/sass": "^3.0.1",
     "@types/jest": "^27.5.2",
     "@types/node": "^16.18.11",
-    "jest": "^27.5.1",
-    "jest-cli": "^27.5.1",
+    "jest": "^30.4.2",
+    "jest-cli": "^30.4.2",
     "puppeteer": "^19.5.2"
   },
   "license": "GPL-3.0-or-later"
